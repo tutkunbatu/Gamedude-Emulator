@@ -1,5 +1,5 @@
 build/
-roms/
+/roms/
 *.sav
 *.state
 *.tmp
