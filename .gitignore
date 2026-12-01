@@ -1,0 +1,6 @@
+build/
+roms/
+*.sav
+*.state
+*.tmp
+tests/roms/*.actual.pgm
